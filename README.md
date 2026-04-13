@@ -1,0 +1,35 @@
+<h1 align="center">開發工具筆記</h1>
+
+<p align="center">
+  <strong><span style="color:#99f6e4;">AI</span></strong>
+  <span style="color:#cbd5e1;"> / </span>
+  <strong><span style="color:#7dd3fc;">TOOLS</span></strong>
+  <span style="color:#cbd5e1;"> / </span>
+  <strong><span style="color:#fbbf24;">CLI</span></strong>
+</p>
+
+<p align="center">
+  AI 工具、開發工具與終端機配置的使用筆記。
+</p>
+
+## AI
+
+| 文件 | 內容 |
+| --- | --- |
+| <strong><span style="color:#99f6e4;">[Claude Code + Codex 安裝與指令](docs/ai/claude-codex-install.md)</span></strong> | 安裝流程、`/codex:setup`、常用 review 指令與使用情境 |
+| <strong><span style="color:#99f6e4;">[Claude Code Skills 安裝與使用](docs/ai/claude-skills.md)</span></strong> | Skill 搜尋、安裝、管理與本專案使用的 skill |
+
+## TOOLS
+
+| 文件 | 內容 |
+| --- | --- |
+| <strong><span style="color:#7dd3fc;">[port-whisperer 連接埠工具](docs/tools/port-whisperer.md)</span></strong> | 查看、清理佔用 port 的程式，常用指令與使用情境 |
+
+## CLI
+
+| 文件 | 內容 |
+| --- | --- |
+| <strong><span style="color:#fbbf24;">[Claude Code 全域設定](docs/cli/claude-global-config.md)</span></strong> | `~/.claude/CLAUDE.md` 全域規則，換電腦可直接複製 |
+| <strong><span style="color:#fbbf24;">[Claude 終端機樣式設定](docs/cli/claude-statusline.md)</span></strong> | `statusLine` 本機設定、顯示內容、其他 Mac 一鍵安裝 |
+| [`statusline-command.sh`](scripts/claude-statusline/statusline-command.sh) | 可攜版 status line 腳本 |
+| [`install-statusline.sh`](scripts/claude-statusline/install-statusline.sh) | 將 status line 安裝到 `~/.claude/` 的一鍵腳本 |
