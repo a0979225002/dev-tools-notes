@@ -1,6 +1,8 @@
 <h1 align="center">開發工具筆記</h1>
 
 <p align="center">
+  <strong><span style="color:#c4b5fd;">CLAUDE</span></strong>
+  <span style="color:#cbd5e1;"> / </span>
   <strong><span style="color:#99f6e4;">AI</span></strong>
   <span style="color:#cbd5e1;"> / </span>
   <strong><span style="color:#7dd3fc;">TOOLS</span></strong>
@@ -11,6 +13,13 @@
 <p align="center">
   AI 工具、開發工具與終端機配置的使用筆記。
 </p>
+
+## CLAUDE
+
+| 文件 | 內容 |
+| --- | --- |
+| <strong><span style="color:#c4b5fd;">[CLAUDE.md 私人全域持久指令](docs/claude/claude-global-config.md)</span></strong> | 私人全域 persistent instructions，換電腦可直接複製 |
+| [`CLAUDE.md`](configs/claude/CLAUDE.md) | 目前使用的全域指令檔，複製到 `~/.claude/` 即可 |
 
 ## AI
 
@@ -29,7 +38,6 @@
 
 | 文件 | 內容 |
 | --- | --- |
-| <strong><span style="color:#fbbf24;">[Claude Code 全域設定](docs/cli/claude-global-config.md)</span></strong> | `~/.claude/CLAUDE.md` 全域規則，換電腦可直接複製 |
 | <strong><span style="color:#fbbf24;">[Claude 終端機樣式設定](docs/cli/claude-statusline.md)</span></strong> | `statusLine` 本機設定、顯示內容、其他 Mac 一鍵安裝 |
 | [`statusline-command.sh`](scripts/claude-statusline/statusline-command.sh) | 可攜版 status line 腳本 |
 | [`install-statusline.sh`](scripts/claude-statusline/install-statusline.sh) | 將 status line 安裝到 `~/.claude/` 的一鍵腳本 |
