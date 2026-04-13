@@ -10,6 +10,7 @@
 - `docs/tools/` — 開發工具
 - `docs/cli/` — 終端機設定
 - `docs/claude/` — Claude Code 設定與規則
+- `docs/skills/` — Claude Code Skills
 
 腳本放 `scripts/`，同樣歸入 README 對應分類的表格。
 
@@ -18,6 +19,8 @@
 
 每個分類對應一個高亮顏色，用於標題標籤和表格連結的 `<span style="color:...">`。
 顏色以 README 標題標籤列現有的為準，新分類須選一個與現有不重複的高亮色。
+
+CLI 分類永遠排在最後面（標籤列和 `## CLI` 區塊都放最底部）。
 
 ## Doc 撰寫格式
 

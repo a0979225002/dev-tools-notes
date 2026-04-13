@@ -7,6 +7,8 @@
   <span style="color:#cbd5e1;"> / </span>
   <strong><span style="color:#7dd3fc;">TOOLS</span></strong>
   <span style="color:#cbd5e1;"> / </span>
+  <strong><span style="color:#fb7185;">SKILLS</span></strong>
+  <span style="color:#cbd5e1;"> / </span>
   <strong><span style="color:#fbbf24;">CLI</span></strong>
 </p>
 
@@ -33,6 +35,13 @@
 | 文件 | 內容 |
 | --- | --- |
 | <strong><span style="color:#7dd3fc;">[port-whisperer 連接埠工具](docs/tools/port-whisperer.md)</span></strong> | 查看、清理佔用 port 的程式，常用指令與使用情境 |
+
+## SKILLS
+
+| 文件 | 內容 |
+| --- | --- |
+| <strong><span style="color:#fb7185;">[Codebase Review Skill](docs/skills/codebase-review-skill.md)</span></strong> | 全 codebase code review，平行 subagent 分區掃描，產出 markdown 報告 |
+| [`SKILL.md`](configs/skills/codebase-review/SKILL.md) | 原始 skill 檔，複製到 `~/.agents/skills/codebase-review/` 即可 |
 
 ## CLI
 
