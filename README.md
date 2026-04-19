@@ -40,8 +40,10 @@
 
 | 文件 | 內容 |
 | --- | --- |
+| <strong><span style="color:#fb7185;">[常用 Skills 整理](docs/skills/common-skills.md)</span></strong> | 本機常備 20 個 skill 的分類表、來源與用途說明 |
 | <strong><span style="color:#fb7185;">[Codebase Review Skill](docs/skills/codebase-review-skill.md)</span></strong> | 全 codebase code review，平行 subagent 分區掃描，產出 markdown 報告 |
 | [`SKILL.md`](configs/skills/codebase-review/SKILL.md) | 原始 skill 檔，複製到 `~/.agents/skills/codebase-review/` 即可 |
+| [`install-skills.sh`](scripts/skills/install-skills.sh) | 一鍵安裝常備 skill，已裝會自動跳過 |
 
 ## CLI
 
