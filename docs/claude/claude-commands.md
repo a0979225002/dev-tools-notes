@@ -60,6 +60,7 @@ Claude Code 的輸入框除了打一般訊息，還吃幾種特別寫法：
 | `/compact` | 壓縮目前對話，保留摘要繼續聊，context 快滿時用 |
 | `/context` | 顯示目前 context 用量分佈，看 system prompt、tools、對話各佔多少 |
 | `/resume` | 列出過去 session 挑一個接著聊 |
+| `/rename` | 幫目前 session 改名，方便之後 `/resume` 找回來 |
 | `/cost` | 看目前這個 session 花了多少 token 與費用 |
 | `/status` | 顯示目前模型、工作目錄、權限模式等狀態 |
 
