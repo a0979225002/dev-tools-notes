@@ -16,14 +16,6 @@
   AI 工具、開發工具與終端機配置的使用筆記。
 </p>
 
-## 上專案先看這個
-
-新 repo 的起手式：`.claude/` 目錄骨架、`@import` 模組化寫法、常見誤解。
-
-<strong><span style="color:#c4b5fd;">[專案 .claude/ 結構](docs/claude/claude-project-structure.md)</span></strong>
-
----
-
 ## CLAUDE
 
 | 文件 | 內容 |
