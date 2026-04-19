@@ -22,6 +22,7 @@
 | --- | --- |
 | <strong><span style="color:#c4b5fd;">[CLAUDE.md 私人全域持久指令](docs/claude/claude-global-config.md)</span></strong> | 私人全域 persistent instructions，換電腦可直接複製 |
 | <strong><span style="color:#c4b5fd;">[專案 .claude/ 結構](docs/claude/claude-project-structure.md)</span></strong> | 新專案的 `.claude/` 目錄骨架、@import 模組化、常見誤解 |
+| <strong><span style="color:#c4b5fd;">[Claude Code 常用指令](docs/claude/claude-commands.md)</span></strong> | slash commands、`!`/`#`/`@` 前綴、`think`/`ultrathink` 思考強度關鍵字 |
 | [`CLAUDE.md`](configs/claude/CLAUDE.md) | 目前使用的全域指令檔，複製到 `~/.claude/` 即可 |
 
 ## AI
